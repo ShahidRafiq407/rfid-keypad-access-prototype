@@ -18,6 +18,17 @@ flowchart TD
 - The controller records enrolled credentials locally and reports access state on the display.
 - The separate Python service receives alert events and handles camera capture for the demonstration.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32 DevKit | Local controller | PlatformIO esp32dev |
+| MFRC522 | RFID reader | SPI interface |
+| 4 × 3 matrix keypad | Keypad input | Pin arrays define four rows and three columns |
+| 16 × 2 I2C LCD | Prompts and access result | Address 0x27 |
+| Status LED and buzzer | Local feedback | Separate outputs |
+| PWM servo | Original demonstrator output | Model unrecorded. The shareable bench copy leaves it inactive by default. |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -41,3 +52,12 @@ flowchart TD
 ## Configuration notes
 
 - This is a controlled access-control demonstration. Original credentials, private endpoints and integration configuration are excluded.
+
+## Release notes
+
+- The public copy is a bench-only RFID and keypad demonstration with empty lab placeholders and no remote alert endpoint. Keep it separate from live access control.
+
+## Source files
+
+- [source/platformio.ini](source/platformio.ini)
+- [source/src/main.cpp](source/src/main.cpp)
