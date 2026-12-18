@@ -2,6 +2,8 @@
 
 An ESP32 access-control demo using RFID, a keypad, a small display, and a servo. A local Python service handles the corresponding camera alert.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete RFID and Keypad Access Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/rfid-and-keypad-access-prototype/).
+
 **Stage** · Firmware and services prototype
 
 ## System overview
@@ -61,3 +63,7 @@ flowchart TD
 
 - [source/platformio.ini](source/platformio.ini)
 - [source/src/main.cpp](source/src/main.cpp)
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
